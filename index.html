@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aga Khan Hospital Nairobi | World-Class Healthcare</title>
+    <meta name="description" content="Aga Khan Hospital Nairobi is a premier specialist and teaching hospital in East Africa, offering world-class medical services and patient care.">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html" class="logo">AGA KHAN HOSPITAL</a>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="doctors.html">Doctors</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="book-appointment.html" class="btn btn-primary">Book Appointment</a></li>
+        </ul>
+        <div class="mobile-toggle" id="mobile-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <h1>Compassionate Care. <br> World-Class Excellence.</h1>
+        <p>Providing East Africa's leading specialist treatment with the latest medical technology and a human touch.</p>
+        <div class="hero-ctas">
+            <a href="book-appointment.html" class="btn btn-primary">Book Appointment</a>
+            <a href="doctors.html" class="btn btn-outline">Find a Doctor</a>
+        </div>
+    </header>
+
+    <!-- Departments Section -->
+    <section id="departments">
+        <div class="section-title">
+            <h2>Our Specialities</h2>
+            <p>Comprehensive care across all major medical fields, delivered by expert consultants.</p>
+        </div>
+        <div class="dept-grid">
+            <div class="dept-card">
+                <h3>Cardiology</h3>
+                <p>Advanced heart care and surgical interventions.</p>
+            </div>
+            <div class="dept-card">
+                <h3>Paediatrics</h3>
+                <p>Specialized healthcare for children from birth to adolescence.</p>
+            </div>
+            <div class="dept-card">
+                <h3>Maternity</h3>
+                <p>Comprehensive care for mothers and newborns in a supportive environment.</p>
+            </div>
+            <div class="dept-card">
+                <h3>Dental Clinic</h3>
+                <p>Expert oral health services and cosmetic dentistry.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Insurance Partners -->
+    <style>
+        .insurance-logos {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 3rem;
+            opacity: 0.7;
+            filter: grayscale(1);
+            transition: var(--transition);
+        }
+        .insurance-logos:hover {
+            opacity: 1;
+            filter: grayscale(0);
+        }
+    </style>
+    <section id="insurance" style="background-color: var(--white); border-bottom: 1px solid #eee;">
+        <div class="section-title">
+            <h2>Insurance Partners</h2>
+            <p>We accept a wide range of local and international insurance providers.</p>
+        </div>
+        <div class="insurance-logos">
+            <div style="font-weight: 700; font-size: 1.5rem; color: #999;">JUBILEE</div>
+            <div style="font-weight: 700; font-size: 1.5rem; color: #999;">NHIF</div>
+            <div style="font-weight: 700; font-size: 1.5rem; color: #999;">AAR</div>
+            <div style="font-weight: 700; font-size: 1.5rem; color: #999;">APA</div>
+            <div style="font-weight: 700; font-size: 1.5rem; color: #999;">BRITAM</div>
+            <div style="font-weight: 700; font-size: 1.5rem; color: #999;">UAP-OLD MUTUAL</div>
+        </div>
+    </section>
+
+    <!-- Doctor Spotlight -->
+    <style>
+        .doctor-spotlight {
+            background-color: var(--secondary);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 4rem;
+        }
+        .doctor-img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+        }
+        .doctor-info h2 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+        @media (max-width: 768px) {
+            .doctor-spotlight {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+    <section class="doctor-spotlight">
+        <img src="assets/images/doctor_m.png" alt="Dr. John Kamau" class="doctor-img">
+        <div class="doctor-info">
+            <h2>Meet Our Leading Consultants</h2>
+            <p>Our team of world-renowned specialists is dedicated to providing you with the best possible care. With years of experience and a passion for medicine, we ensure your health is in good hands.</p>
+            <br>
+            <a href="doctors.html" class="btn btn-primary">View All Doctors</a>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <style>
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .testimonial-card {
+            background-color: var(--white);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+        }
+        .stars {
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+    </style>
+    <section id="testimonials">
+        <div class="section-title">
+            <h2>Patient Stories</h2>
+            <p>Hear from those who have experienced our world-class care first-hand.</p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"The care I received at Aga Khan was exceptional. The staff was professional, and the facility was top-notch."</p>
+                <br>
+                <strong>- Sarah Wanjiku</strong>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"Efficient booking and excellent specialists. I felt well-informed and cared for throughout my treatment."</p>
+                <br>
+                <strong>- David Omari</strong>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"The best maternity experience. The nurses were so supportive and the environment was very calm."</p>
+                <br>
+                <strong>- Anita K.</strong>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"Professionalism at its peak. I would highly recommend the cardiology department."</p>
+                <br>
+                <strong>- Peter N.</strong>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest News Preview -->
+    <section id="news-preview" style="background-color: var(--secondary);">
+        <div class="section-title">
+            <h2>Latest from Our Hospital</h2>
+            <p>Health tips, medical breakthroughs, and community news.</p>
+        </div>
+        <div class="news-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+            <div class="news-card" style="background: var(--white); border-radius: 8px; overflow: hidden; box-shadow: var(--shadow-sm);">
+                <img src="assets/images/news_01.png" alt="Heart Health" style="width: 100%; height: 200px; object-fit: cover;">
+                <div style="padding: 1.5rem;">
+                    <span style="color: var(--accent); font-size: 0.8rem; font-weight: 600;">HEALTH TIPS</span>
+                    <h3 style="font-size: 1.4rem; margin: 0.5rem 0;">5 Ways to Improve Heart Health</h3>
+                    <a href="news.html" style="color: var(--primary); font-weight: 600; font-size: 0.9rem;">Read More &rarr;</a>
+                </div>
+            </div>
+            <div class="news-card" style="background: var(--white); border-radius: 8px; overflow: hidden; box-shadow: var(--shadow-sm);">
+                <img src="assets/images/news_02.png" alt="Robotic Surgery" style="width: 100%; height: 200px; object-fit: cover;">
+                <div style="padding: 1.5rem;">
+                    <span style="color: var(--accent); font-size: 0.8rem; font-weight: 600;">HOSPITAL NEWS</span>
+                    <h3 style="font-size: 1.4rem; margin: 0.5rem 0;">New Robotic Surgery Wing</h3>
+                    <a href="news.html" style="color: var(--primary); font-weight: 600; font-size: 0.9rem;">Read More &rarr;</a>
+                </div>
+            </div>
+            <div class="news-card" style="background: var(--white); border-radius: 8px; overflow: hidden; box-shadow: var(--shadow-sm);">
+                <img src="assets/images/news_03.png" alt="Pediatric Care" style="width: 100%; height: 200px; object-fit: cover;">
+                <div style="padding: 1.5rem;">
+                    <span style="color: var(--accent); font-size: 0.8rem; font-weight: 600;">WELLNESS</span>
+                    <h3 style="font-size: 1.4rem; margin: 0.5rem 0;">Preparing Kids for Surgery</h3>
+                    <a href="news.html" style="color: var(--primary); font-weight: 600; font-size: 0.9rem;">Read More &rarr;</a>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 3rem;">
+            <a href="news.html" class="btn btn-outline">View All News & Tips</a>
+        </div>
+    </section>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/254700000000?text=Hello,%20I%20need%20help%20with..." class="whatsapp-btn" target="_blank">
+        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/>
+        </svg>
+    </a>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>Aga Khan Hospital</h4>
+                <p>Third Parklands Avenue, Nairobi, Kenya</p>
+                <p>Phone: +254 700 000 000</p>
+                <p>Email: info@agakhanhospitals.org</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="services.html">Departments</a></li>
+                    <li><a href="doctors.html">Find a Doctor</a></li>
+                    <li><a href="book-appointment.html">Book Appointment</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Get health tips and news delivered to your inbox.</p>
+                <form style="display: flex; margin-top: 1rem;">
+                    <input type="email" placeholder="Email Address" style="padding: 0.5rem; border-radius: 4px 0 0 4px; border: none; flex-grow: 1;">
+                    <button type="submit" class="btn btn-primary" style="padding: 0.5rem 1rem; border-radius: 0 4px 4px 0;">Join</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Aga Khan Hospital Nairobi. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
